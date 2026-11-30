@@ -12,7 +12,6 @@ rust-version = "1.95"
 description = "An asynchronous OAuth2 flow implementation."
 documentation = "https://docs.rs/async-oauth2"
 readme = "README.md"
-homepage = "https://github.com/udoprog/async-oauth2"
 repository = "https://github.com/udoprog/async-oauth2"
 license = "MIT OR Apache-2.0"
 keywords = ["auth", "oauth2"]
